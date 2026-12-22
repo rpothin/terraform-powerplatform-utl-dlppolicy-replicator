@@ -2,39 +2,21 @@
 
 Thank you for your interest in contributing to this project! We appreciate your enthusiasm.
 
-## Current Status
-
-This project is in its **early stages**. We are not yet accepting code contributions while we establish:
-
-- Coding guidelines and style standards
-- Testing requirements and patterns
-- Code review processes
-- CI/CD pipeline maturity
-
-## How You Can Help Today
-
-Even though we're not accepting code contributions yet, there are several ways you can participate:
+## How to Participate
 
 | Channel                                 | Use For                                                        |
 | --------------------------------------- | -------------------------------------------------------------- |
-| [GitHub Issues](../../issues)           | Report bugs, suggest features                                  |
-| [GitHub Discussions](../../discussions) | General conversations, ideas, community support, ask questions |
+| [GitHub Discussions](https://github.com/rpothin/terraform-powerplatform-utl-dlppolicy-replicator/discussions) | Ideas, questions, and community support |
+| [GitHub Issues](https://github.com/rpothin/terraform-powerplatform-utl-dlppolicy-replicator/issues) | Actionable bug reports and proposals |
 
-### Filing Issues
+Start ideas in Discussions; a concrete proposal can become an issue when it is ready to act on. Please use the issue templates for actionable reports:
 
-- **Bug reports**: Use the [bug report template](../../issues/new?template=bug_report.yml)
-- **Feature requests**: Use the [feature request template](../../issues/new?template=feature_request.yml)
+- **Bug reports**: Use the [bug report template](https://github.com/rpothin/terraform-powerplatform-utl-dlppolicy-replicator/issues/new?template=bug_report.yml)
+- **Proposals**: Use the [feature request template](https://github.com/rpothin/terraform-powerplatform-utl-dlppolicy-replicator/issues/new?template=feature_request.yml)
 
-## When Will Code Contributions Open?
+The owner handles implementation, with AI assistance where useful. Community implementation pull requests are not invited; owner-authored and automated maintenance pull requests remain part of the project workflow.
 
-We plan to open code contributions once the following are in place:
-
-1. Documented coding standards and style guide
-2. Comprehensive test coverage requirements
-3. Established code review workflow
-4. Mature CI/CD pipelines
-
-We will update this file and announce when code contributions are welcome. Watch this repository to stay informed.
+For vulnerabilities, use the private reporting process in [SECURITY.md](SECURITY.md), not Issues or Discussions.
 
 ## Code of Conduct
 
