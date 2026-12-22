@@ -43,17 +43,19 @@ We agree to restrict the following behaviors in our community. Instances, threat
 
 Tensions can occur between community members even when they are trying their best to collaborate. Not every conflict represents a code of conduct violation, and this Code of Conduct reinforces encouraged behaviors and norms that can help avoid conflicts and minimize harm.
 
-When an incident does occur, it is important to report it promptly. To report a possible violation, please [open a GitHub issue](https://github.com/rpothin/terraform-powerplatform-module-template/issues/new) or, for sensitive matters that require confidentiality, contact the primary maintainer directly via GitHub at [@rpothin](https://github.com/rpothin).
+When an incident occurs, report it promptly. For a confidential conduct report, use this repository's [private vulnerability reporting form](https://github.com/rpothin/terraform-powerplatform-utl-dlppolicy-replicator/security/advisories/new). Although the form is designed for vulnerabilities, identify the report as a code of conduct concern and mark vulnerability-specific fields as not applicable. Do not post sensitive details publicly. The owner will not publish a conduct report as a security advisory.
 
-Community Moderators take reports of violations seriously and will make every effort to respond in a timely manner. They will investigate all reports of code of conduct violations, reviewing messages, logs, and recordings, or interviewing witnesses and other participants. Community Moderators will keep investigation and enforcement actions as transparent as possible while prioritizing safety and confidentiality. In order to honor these values, enforcement actions are carried out in private with the involved parties, but communicating to the whole community may be part of a mutually agreed upon resolution.
+For content already posted publicly, use GitHub's **Report content** option on the post or comment. Choose **Report to repository admins** when available to notify the owner. Reports sent to GitHub Support go to GitHub and are not necessarily forwarded to the owner; see [GitHub's reporting guidance](https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam).
+
+The repository owner handles reports received by the project and makes moderation decisions, with Copilot assistance where useful. The owner will make a best effort to respond promptly and handle reports with care for safety and confidentiality.
 
 ## Addressing and Repairing Harm
 
-If an investigation by the Community Moderators finds that this Code of Conduct has been violated, the following enforcement ladder may be used to determine how best to repair harm, based on the incident's impact on the individuals involved and the community as a whole. Depending on the severity of a violation, lower rungs on the ladder may be skipped.
+If the repository owner determines that this Code of Conduct has been violated, the following enforcement ladder may be used to determine how best to repair harm, based on the incident's impact on the individuals involved and the community as a whole. Depending on the severity of a violation, lower rungs on the ladder may be skipped.
 
 1. **Warning**
    1. Event: A violation involving a single incident or series of incidents.
-   2. Consequence: A private, written warning from the Community Moderators.
+   2. Consequence: A private, written warning from the repository owner.
    3. Repair: Examples of repair include a private written apology, acknowledgement of responsibility, and seeking clarification on expectations.
 
 2. **Temporarily Limited Activities**
@@ -62,16 +64,16 @@ If an investigation by the Community Moderators finds that this Code of Conduct 
    3. Repair: Examples of repair may include making an apology, using the cooldown period to reflect on actions and impact, and being thoughtful about re-entering community spaces after the period is over.
 
 3. **Temporary Suspension**
-   1. Event: A pattern of repeated violation which the Community Moderators have tried to address with warnings, or a single serious violation.
+   1. Event: A pattern of repeated violation which the repository owner has tried to address with warnings, or a single serious violation.
    2. Consequence: A private written warning with conditions for return from suspension. In general, temporary suspensions give the person being suspended time to reflect upon their behavior and possible corrective actions.
    3. Repair: Examples of repair include respecting the spirit of the suspension, meeting the specified conditions for return, and being thoughtful about how to reintegrate with the community when the suspension is lifted.
 
 4. **Permanent Ban**
-   1. Event: A pattern of repeated code of conduct violations that other steps on the ladder have failed to resolve, or a violation so serious that the Community Moderators determine there is no way to keep the community safe with this person as a member.
+   1. Event: A pattern of repeated code of conduct violations that other steps on the ladder have failed to resolve, or a violation so serious that the repository owner determines there is no way to keep the community safe with this person as a member.
    2. Consequence: Access to all community spaces, tools, and communication channels is removed. In general, permanent bans should be rarely used, should have strong reasoning behind them, and should only be resorted to if working through other remedies has failed to change the behavior.
    3. Repair: There is no possible repair in cases of this severity.
 
-This enforcement ladder is intended as a guideline. It does not limit the ability of Community Moderators to use their discretion and judgment, in keeping with the best interests of our community.
+This enforcement ladder is intended as a guideline. It does not limit the ability of the repository owner to use discretion and judgment, in keeping with the best interests of our community.
 
 ## Scope
 

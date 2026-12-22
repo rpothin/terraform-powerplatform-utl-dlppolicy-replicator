@@ -11,7 +11,8 @@ This project is maintained on a best-effort basis by a single maintainer.
 ## Reporting Issues
 
 For security vulnerabilities, follow the process described in [SECURITY.md](SECURITY.md).
-For bugs or feature requests, open a GitHub issue.
+For questions and ideas, start a [Discussion](https://github.com/rpothin/terraform-powerplatform-utl-dlppolicy-replicator/discussions).
+For actionable bugs or proposals, open an [issue](https://github.com/rpothin/terraform-powerplatform-utl-dlppolicy-replicator/issues).
 
 ## Releases
 
